@@ -6,7 +6,7 @@ toolchain go1.23.5
 
 require (
 	github.com/gorilla/mux v1.8.0
-	github.com/gorilla/websocket v1.5.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/lib/pq v1.10.9
 	github.com/rs/zerolog v1.33.0
 	go.mau.fi/util v0.8.5-0.20250203220331-1c0d19ea6003
